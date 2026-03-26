@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>골라봐</title>
+<style>
+body {
+    font-family: Arial;
+    text-align: center;
+    background-color: #f4f4f4;
+    padding-top: 100px;
+}
+.box {
+    background: white;
+    padding: 40px;
+    margin: auto;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px gray;
+}
+button {
+    padding: 15px 25px;
+    margin: 10px;
+    font-size: 16px;
+}
+</style>
+</head>
+<body>
+
+<div class="box">
+<h2>골라봐</h2>
+<p id="question">짜장 vs 짬뽕</p>
+
+<button onclick="choose('짜장')">짜장</button>
+<button onclick="choose('짬뽕')">짬뽕</button>
+
+<p id="result"></p>
+</div>
+
+<script>
+function choose(choice) {
+    document.getElementById("result").innerText =
+    choice + " 선택! 후회하지마라.";
+}
+</script>
+
+</body>
+</html>
